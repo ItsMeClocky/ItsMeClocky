@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "ItsMeClocky",
-  "seed": "#5C7CFF",
+  "seed": "#E5484D",
   "seedFromAvatar": false,
-  "scheme": "tonalSpot",
+  "scheme": "vibrant",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -23,7 +23,7 @@
     "name": "ClockyChan",
     "subtitle": "Teenager who likes to code (and sometimes vibecode)",
     "typing": true,
-    "avatarShape": "soft",
+    "avatarShape": "pill",
     "chips": [
       {
         "icon": "location_on",
@@ -75,8 +75,8 @@
             "label": "Python"
           },
           {
-            "icon": "brand:react",
-            "label": "React"
+            "icon": "brand:cplusplus",
+            "label": "C++"
           }
         ]
       },
@@ -136,19 +136,19 @@
       },
       {
         "icon": "brand:discord",
-        "url": "https://discord.com/"
+        "url": "https://discord.gg/G6ZE2E56jD"
       }
     ],
     "variant": "chip",
     "fill": "tonal",
-    "card": true
+    "card": false
   },
   "buttons": {
     "items": [
       {
         "icon": "language",
-        "label": "i dont have a website :(",
-        "url": "",
+        "label": "i dont have a website",
+        "url": "skola-app.org",
         "style": "filled"
       },
       {
@@ -157,6 +157,7 @@
         "url": "https://github.com/ItsMeClocky",
         "style": "tonal"
       }
-    ]
+    ],
+    "card": false
   }
 }
