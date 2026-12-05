@@ -1,10 +1,15 @@
 {
- "key": "77c5f361",
+ "key": "bf6ae9d",
  "stars": 0,
- "contributions": 6,
- "repos": 1,
+ "contributions": 12,
+ "repos": 2,
  "followers": 3,
- "languages": [],
+ "languages": [
+  [
+   "Python",
+   97490
+  ]
+ ],
  "days": [
   [
    {
@@ -112,7 +117,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 10,
     "day": 5,
     "today": true
    }
@@ -124,6 +129,15 @@
  },
  "pins": [],
  "all": [
+  {
+   "name": "AJAZZ-SfL",
+   "url": "https://github.com/ItsMeClocky/AJAZZ-SfL",
+   "text": "AJAZZ SfL (Software for Linux) is a program to use ajazz own software but with better GUI on Linux, This project is just for fun and an hoby, dont expect everything to work right at first, report bugs if finded any. (This Project is VIBECODED. Made for fun when im bored)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
   {
    "name": "ItsMeClocky",
    "url": "https://github.com/ItsMeClocky/ItsMeClocky",
