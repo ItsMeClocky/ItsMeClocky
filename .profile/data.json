@@ -1,5 +1,5 @@
 {
- "key": "bf7abe1a",
+ "key": "52b40c1a",
  "stars": 0,
  "contributions": 13,
  "repos": 2,
@@ -112,7 +112,7 @@
   {
    "name": "AJAZZ-SfL",
    "url": "https://github.com/ItsMeClocky/AJAZZ-SfL",
-   "text": "AJAZZ SfL (Software for Linux) is a program to use ajazz own software but with better GUI on Linux, This project is just for fun and an hoby, dont expect everything to work right at first, report bugs if finded any. (This Project is VIBECODED. Made for fun when im bored)",
+   "text": "(This Project is VIBECODED. Made for fun when im bored) AJAZZ SfL (Software for Linux) is a program to use ajazz own software but with better GUI on Linux, This project is just for fun and an hoby, dont expect everything to work right at first, report bugs if finded any.",
    "fork": false,
    "stars": 0,
    "language": "Python",
