@@ -1,8 +1,8 @@
 {
- "key": "6f6ef41a",
+ "key": "8efae074",
  "stars": 0,
- "contributions": 13,
- "repos": 2,
+ "contributions": 15,
+ "repos": 3,
  "followers": 3,
  "languages": [
   [
@@ -80,7 +80,7 @@
     "today": false
    },
    {
-    "c": 10,
+    "c": 12,
     "day": 5,
     "today": false
    }
@@ -104,9 +104,13 @@
    {
     "c": 0,
     "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -130,6 +134,15 @@
    "name": "ItsMeClocky",
    "url": "https://github.com/ItsMeClocky/ItsMeClocky",
    "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Skola-Browser",
+   "url": "https://github.com/ItsMeClocky/Skola-Browser",
+   "text": "Skola Browser is a browser based on Firefox Gecko, inspirated by Librewolf, is made to give users control and still get personality on their browser, made by the non-profit project 'Skola'.",
    "fork": false,
    "stars": 0,
    "language": null,
